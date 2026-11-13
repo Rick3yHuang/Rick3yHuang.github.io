@@ -17,9 +17,9 @@ permalink: /teaching/math-1553/
 
 <section class="current-course-dashboard" aria-label="Current MATH 1553 information">
   <article class="current-course-card current-course-card--week">
-    <p class="current-course-card__label">Week 11/02/2026–11/06/2026</p>
-    <h2>Eigenvalues and Eigenvectors</h2>
-    <a href="#week-09">View latest notes (Week 09) <span aria-hidden="true">↓</span></a>
+    <p class="current-course-card__label">Week 11/09/2026–11/13/2026</p>
+    <h2>The Characteristic Polynomial, Diagonalization &amp; Complex Eigenvalues</h2>
+    <a href="#week-10">View latest notes (Week 10) <span aria-hidden="true">↓</span></a>
   </article>
 
   <article class="current-course-card">
@@ -145,6 +145,34 @@ permalink: /teaching/math-1553/
       <div class="current-course-announcement current-course-announcement--quiz" data-event-end="2026-11-06T16:20:00">
         <time datetime="2026-11-06T15:30:00">November 6 · 3:30–4:20 PM</time>
         <h3>Studio — <span class="current-course-announcement__highlight">In-studio quiz (quiz 6)</span></h3>
+      </div>
+      <div class="current-course-announcement" data-event-end="2026-11-13T14:30:00">
+        <time datetime="2026-11-13T13:30:00">November 13 · 1:30–2:30 PM</time>
+        <h3>Office hour</h3>
+      </div>
+      <div class="current-course-announcement current-course-announcement--quiz" data-event-end="2026-11-13T16:20:00">
+        <time datetime="2026-11-13T15:30:00">November 13 · 3:30–4:20 PM</time>
+        <h3>Studio — <span class="current-course-announcement__highlight">In-studio quiz (quiz 7)</span></h3>
+      </div>
+      <div class="current-course-announcement" data-event-end="2026-11-17T16:30:00">
+        <time datetime="2026-11-17T15:00:00">Tuesday, November 17 · 3:00–4:30 PM</time>
+        <h3>Extra office hour<br><a class="current-course-announcement__map" href="https://www.google.com/maps/search/?api=1&amp;query=Clough+Undergraduate+Learning+Commons%2C+Georgia+Tech" target="_blank" rel="noopener noreferrer">Clough 455 <span aria-hidden="true">↗</span></a></h3>
+      </div>
+      <div class="current-course-announcement" data-event-end="2026-11-18T19:45:00">
+        <time datetime="2026-11-18T18:30:00">Wednesday, November 18 · 6:30–7:45 PM</time>
+        <h3><span class="current-course-announcement__highlight">Midterm 3</span> — Sections 3.5–3.6, 4.1–5.2 &amp; 5.4–5.5<br><a class="current-course-announcement__map" href="https://www.google.com/maps/search/?api=1&amp;query=Instructional+Center%2C+Georgia+Tech" target="_blank" rel="noopener noreferrer">Instructional Center 103 <span aria-hidden="true">↗</span></a></h3>
+      </div>
+      <div class="current-course-announcement" data-event-end="2026-11-20T14:30:00">
+        <time datetime="2026-11-20T13:30:00">November 20 · 1:30–2:30 PM</time>
+        <h3>Office hour</h3>
+      </div>
+      <div class="current-course-announcement" data-event-end="2026-11-20T16:20:00">
+        <time datetime="2026-11-20">November 20</time>
+        <h3><span class="current-course-announcement__highlight">NO STUDIO, NO QUIZ</span></h3>
+      </div>
+      <div class="current-course-announcement" data-event-end="2026-11-27T16:20:00">
+        <time datetime="2026-11-27">November 27</time>
+        <h3><span class="current-course-announcement__highlight">NO OFFICE HOUR, NO STUDIO, NO QUIZ</span></h3>
       </div>
     </div>
   </article>
@@ -309,6 +337,29 @@ permalink: /teaching/math-1553/
       </div>
     </div>
   </details>
+
+  <details class="course-note" id="week-10">
+    <summary>
+      <span class="course-note__week">Week 10 · Sections 5.2 &amp; 5.4–5.5</span>
+      <span class="course-note__title">The Characteristic Polynomial, Diagonalization &amp; Complex Eigenvalues</span>
+      <span class="course-note__toggle" aria-hidden="true"></span>
+    </summary>
+    <div class="course-note__body">
+      <figure class="course-pdf-pages" aria-label="Week 10 notes">
+        <img src="{{ '/assets/images/teaching/math-1553/fall-2026-week10/page-1.webp' | relative_url }}" width="1800" height="1391" loading="lazy" decoding="async" alt="Week 10, page 1: The Characteristic Polynomial: eigenvalues as roots, trace, and strategies for factoring.">
+        <img src="{{ '/assets/images/teaching/math-1553/fall-2026-week10/page-2.webp' | relative_url }}" width="1800" height="1391" loading="lazy" decoding="async" alt="Week 10, page 2: Diagonalization: similarity, the diagonalization theorem, and algebraic and geometric multiplicity.">
+        <img src="{{ '/assets/images/teaching/math-1553/fall-2026-week10/page-3.webp' | relative_url }}" width="1800" height="1391" loading="lazy" decoding="async" alt="Week 10, page 3: Complex Eigenvalues: conjugate pairs and a shortcut for finding eigenvectors of 2 by 2 matrices.">
+      </figure>
+      <div class="course-note__actions">
+        <a href="{{ '/output/pdf/math-1553-fall-2026-week10.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Download Week 10 notes (PDF) <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </details>
+
+  <a class="course-complete-notes course-complete-notes--review" id="midterm-3-review" href="{{ '/output/pdf/m3.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">
+    <span><small>Cumulative review · Sections 3.5–3.6, 4.1–5.2 &amp; 5.4–5.5 · 7 pages</small><strong>Midterm 3 Review</strong></span>
+    <em>PDF <span aria-hidden="true">↗</span></em>
+  </a>
 
 </section>
 
