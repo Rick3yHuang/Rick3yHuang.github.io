@@ -17,9 +17,9 @@ permalink: /teaching/math-1553/
 
 <section class="current-course-dashboard" aria-label="Current MATH 1553 information">
   <article class="current-course-card current-course-card--week">
-    <p class="current-course-card__label">Week 11/09/2026–11/13/2026</p>
-    <h2>The Characteristic Polynomial, Diagonalization &amp; Complex Eigenvalues</h2>
-    <a href="#week-10">View latest notes (Week 10) <span aria-hidden="true">↓</span></a>
+    <p class="current-course-card__label">Week 11/30/2026–12/04/2026</p>
+    <h2>Dot Products and Orthogonality, Orthogonal Complements, Orthogonal Projection &amp; Least-Squares Solutions</h2>
+    <a href="#week-11">View latest notes (Week 11) <span aria-hidden="true">↓</span></a>
   </article>
 
   <article class="current-course-card">
@@ -173,6 +173,18 @@ permalink: /teaching/math-1553/
       <div class="current-course-announcement" data-event-end="2026-11-27T16:20:00">
         <time datetime="2026-11-27">November 27</time>
         <h3><span class="current-course-announcement__highlight">NO OFFICE HOUR, NO STUDIO, NO QUIZ</span></h3>
+      </div>
+      <div class="current-course-announcement" data-event-end="2026-12-04T14:30:00">
+        <time datetime="2026-12-04T13:30:00">December 4 · 1:30–2:30 PM</time>
+        <h3>Office hour</h3>
+      </div>
+      <div class="current-course-announcement" data-event-end="2026-12-04T16:20:00">
+        <time datetime="2026-12-04T15:30:00">December 4 · 3:30–4:20 PM</time>
+        <h3>Studio — <span class="current-course-announcement__highlight">NO QUIZ</span></h3>
+      </div>
+      <div class="current-course-announcement" data-event-end="2026-12-15T20:50:00">
+        <time datetime="2026-12-15T18:00:00">Tuesday, December 15 · 6:00–8:50 PM</time>
+        <h3><span class="current-course-announcement__highlight">Final Exam · Section J</span><br><a class="current-course-announcement__map current-course-exam-location-change" href="https://www.google.com/maps/search/?api=1&amp;query=Howey+Physics%2C+Georgia+Tech" target="_blank" rel="noopener noreferrer">Howey L2 — Location changed <span aria-hidden="true">↗</span></a></h3>
       </div>
     </div>
   </article>
@@ -358,6 +370,30 @@ permalink: /teaching/math-1553/
 
   <a class="course-complete-notes course-complete-notes--review" id="midterm-3-review" href="{{ '/output/pdf/m3.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">
     <span><small>Cumulative review · Sections 3.5–3.6, 4.1–5.2 &amp; 5.4–5.5 · 7 pages</small><strong>Midterm 3 Review</strong></span>
+    <em>PDF <span aria-hidden="true">↗</span></em>
+  </a>
+
+  <details class="course-note" id="week-11">
+    <summary>
+      <span class="course-note__week">Week 11 · Sections 6.1–6.4</span>
+      <span class="course-note__title">Dot Products and Orthogonality, Orthogonal Complements, Orthogonal Projection &amp; Least-Squares Solutions</span>
+      <span class="course-note__toggle" aria-hidden="true"></span>
+    </summary>
+    <div class="course-note__body">
+      <figure class="course-pdf-pages" aria-label="Week 11 notes">
+        <img src="{{ '/assets/images/teaching/math-1553/fall-2026-week11/page-1.webp' | relative_url }}" width="1800" height="1391" loading="lazy" decoding="async" alt="Week 11, page 1: Dot Products and Orthogonality and Orthogonal Complements.">
+        <img src="{{ '/assets/images/teaching/math-1553/fall-2026-week11/page-2.webp' | relative_url }}" width="1800" height="1391" loading="lazy" decoding="async" alt="Week 11, page 2: Orthogonal Projection and orthogonal decomposition.">
+        <img src="{{ '/assets/images/teaching/math-1553/fall-2026-week11/page-3.webp' | relative_url }}" width="1800" height="1391" loading="lazy" decoding="async" alt="Week 11, page 3: Least-Squares Solutions and normal equations.">
+
+      </figure>
+      <div class="course-note__actions">
+        <a href="{{ '/output/pdf/math-1553-fall-2026-week11.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Download Week 11 notes (PDF) <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </details>
+
+  <a class="course-complete-notes course-complete-notes--review" id="complete-studio-notes" href="{{ '/output/pdf/math-1553-fall-2026-complete-notes.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">
+    <span><small>Complete collection · 26 pages</small><strong>Complete Studio Notes</strong></span>
     <em>PDF <span aria-hidden="true">↗</span></em>
   </a>
 

@@ -322,15 +322,13 @@ html {
   background: #193142;
 }
 
-[data-theme="dark"] .course-complete-notes--review {
+[data-theme="dark"] .course-complete-notes--review,
+[data-theme="dark"] .course-complete-notes--complete {
   color: #ead69b;
   background: rgba(94, 71, 21, 0.3);
   border-color: #806d38;
 }
 
-[data-theme="dark"] .course-complete-notes--complete {
-  background: rgba(30, 85, 119, 0.3);
-}
 
 [data-theme="dark"] .course-term-details,
 [data-theme="dark"] .teaching-quick-links {
@@ -2068,19 +2066,21 @@ a.research-link:focus-visible {
 }
 
 .course-complete-notes--review em,
-.course-complete-notes--review small {
+.course-complete-notes--review small,
+.course-complete-notes--complete em,
+.course-complete-notes--complete small {
   color: #80651e;
 }
 
 .course-complete-notes--complete {
-  background: rgba(222, 239, 249, 0.68);
-  border-color: rgba(29, 104, 158, 0.62);
+  background: rgba(250, 244, 227, 0.58);
+  border-color: rgba(179, 143, 47, 0.52);
 }
 
 .course-complete-notes--complete:hover,
 .course-complete-notes--complete:focus-visible {
-  background: rgba(222, 239, 249, 0.96);
-  border-color: var(--blue);
+  background: rgba(250, 244, 227, 0.92);
+  border-color: #9a7924;
 }
 
 .course-materials-archive .course-complete-notes {
@@ -3394,4 +3394,13 @@ td {
   .current-course-dashboard__resource {
     grid-column: 1;
   }
+}
+
+.current-course-announcement a.current-course-exam-location-change {
+  color: #c62828;
+  font-weight: 700;
+}
+
+[data-theme="dark"] .current-course-announcement a.current-course-exam-location-change {
+  color: #ff8a80;
 }
